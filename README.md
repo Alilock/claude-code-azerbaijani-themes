@@ -127,7 +127,7 @@ Your choice is kept for the next session. To leave: `claude plugin uninstall aze
 - It also gives the app its colors, light and dark, so it replaces any other theme mod you have on.
 - In windows under 1100 points wide, the border and the shore step out of the way. A panel opened on the right can still end up over them.
 - The sea moves all the time, so it costs more battery than the carpet. With Reduce Motion on, it holds still.
-- It has hung on one wall so far, on one Mac.
+- It has hung on one wall so far, on one Mac. It should also draw in the mobile app, but nobody has looked.
 
 ## Credits
 

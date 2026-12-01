@@ -1,4 +1,4 @@
-"""Weaves hooks/carpet.ts. Run it from anywhere: python3 tools/weave.py
+"""Weaves hooks/daryanur.ts. Run it from anywhere: python3 tools/weave.py
 
 Every cell of a grid is one knot, and a letter is its yarn:
 border: K outline, R madder, D deep madder, N indigo, B sky, G gold, I ivory, V green;

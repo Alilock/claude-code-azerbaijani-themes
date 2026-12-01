@@ -1,4 +1,4 @@
-"""Paints hooks/axsam.ts. Run it from anywhere: python3 tools/axsam.py [tree seed]"""
+"""Paints hooks/axsam.ts and docs/axsam-night.svg. Run it from anywhere: python3 tools/axsam.py [tree seed]"""
 import json
 import math
 import random
