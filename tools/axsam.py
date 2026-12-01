@@ -117,4 +117,8 @@ svg=('<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><style>
 svg=re.sub(r'(?<=\d) -','-',svg)
 Path(__file__).parent.parent.joinpath('hooks/axsam.ts').write_text(
     '// Painted by tools/axsam.py. Edit that, not this.\nexport const AXSAM = ' + json.dumps(svg) + '\n')
+# the same night for the README: always dark, always with its shore
+night=svg.replace('width="100%" height="100%"','width="1440" height="900"',1).replace(css(pal_light,G['light']),css(pal_dark,G['dark']))
+night=night.replace('@media (max-width: 1100px){.shore{display:none}}','')
+Path(__file__).parent.parent.joinpath('docs/axsam-night.svg').write_text(night)
 print(f'{len(svg):,} of 131,072 characters')

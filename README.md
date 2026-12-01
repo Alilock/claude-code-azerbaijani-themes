@@ -74,7 +74,7 @@ Want another motif? Move some letters in [`tools/weave.py`](tools/weave.py) and 
 
 ## Axşam
 
-<img src="docs/axsam-dark.jpg" width="100%" alt="The Axşam theme at night: oil derricks in lilac haze, a pale moon and its path on the water, gulls, and a flowering shore with a tree bent by the wind">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/axsam-dark.jpg"><img src="docs/axsam-night.svg" width="100%" alt="The Axşam theme at night: oil derricks in lilac haze, a pale moon and its path on the water, gulls, and a flowering shore with a tree bent by the wind"></picture>
 
 *Evening.* It is short for *Xəzərdə axşam*, a painting by [Sattar Bahlulzade](https://en.wikipedia.org/wiki/Sattar_Bahlulzade) (1909–1974). He spent days out on the Caspian among the oil rigs and painted them as if they were made of fog. No painting of his is reproduced here. These are the ones that were looked at for a long time:
 
@@ -91,7 +91,7 @@ Every brush stroke comes from a random number generator. Its seed is 1909, the y
 
 <img src="docs/six-trees.jpg" width="100%" alt="Six candidate trees side by side, each bent differently by the wind">
 
-Click the bare water and a ring spreads out. Press the speaker in the session's title bar and you hear the sea. There is no recording in this repository: the app makes the sound from a page of numbers. One wave was first written a second too long. The engine refused it, our own fallback swallowed the error, and the sea went silent without a word. There is a test for that now.
+The night above is moving, slowly. In the app, click the bare water and a ring spreads out. Press the speaker in the session's title bar and you hear the sea. There is no recording in this repository: the app makes the sound from a page of numbers. One wave was first written a second too long. The engine refused it, our own fallback swallowed the error, and the sea went silent without a word. There is a test for that now.
 
 ## Install
 
