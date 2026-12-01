@@ -1,0 +1,12 @@
+{
+  "name": "azerbaijani-themes",
+  "owner": {
+    "name": "Alilock"
+  },
+  "plugins": [
+    {
+      "name": "azerbaijani-themes",
+      "source": "./"
+    }
+  ]
+}

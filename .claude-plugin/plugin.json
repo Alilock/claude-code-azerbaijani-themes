@@ -1,0 +1,17 @@
+{
+  "name": "azerbaijani-themes",
+  "version": "1.0.0",
+  "description": "A Daryanur carpet and a Caspian evening behind the Claude Code desktop chat. /backdrop switches.",
+  "author": {
+    "name": "Alilock"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Alilock/claude-code-azerbaijani-themes",
+  "keywords": [
+    "claude-code",
+    "theme",
+    "azerbaijan",
+    "carpet",
+    "caspian"
+  ]
+}
