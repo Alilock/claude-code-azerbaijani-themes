@@ -133,7 +133,7 @@ export const register: Register = on => {
     const name = typed
       ? NAMES.find(n => plain(n).startsWith(typed))
       : await $.ui.ask('Which theme?', NAMES).catch(() => undefined) // dismissed
-    if (name === undefined || !(name in LOOKS)) {
+    if (name === undefined || !NAMES.includes(name)) {
       return { text: `The theme stays. There is: ${NAMES.join(', ')}` }
     }
     await $.store.set('theme', name)

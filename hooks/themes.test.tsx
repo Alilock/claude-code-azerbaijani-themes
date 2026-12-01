@@ -5,7 +5,7 @@ const setup = (on: any, stored?: string) => {
   on('store.get', (_: any, e: any) => ({ value: s.store[e.key] }))
   on('store.set', (_: any, e: any) => { s.store[e.key] = e.value; return { value: undefined } })
   on('command.register', () => ({ value: { command: 'backdrop' } }))
-  on('tool.call', (_: any, e: any) => { s.asked++; if (s.dismiss) return { deny: 'dismissed' }; return { result: { questions: e.questions, answers: { 'Which theme?': 'Daryanur' } } } })
+  on('tool.call', (_: any, e: any) => { s.asked++; if (s.dismiss) return { deny: 'dismissed' }; return { result: { questions: e.questions, answers: { 'Which theme?': s.answer ?? 'Daryanur' } } } })
   on('session.start', (_: any, e: any) => ({ cwd: e.cwd }))
   return s
 }
@@ -44,4 +44,9 @@ test('names are found with or without Azerbaijani letters', async ($, on) => {
   for (const [args, want] of [['Axşam', 'axsam'], ['dəryanur', 'daryanur'], ['AXSAM', 'axsam'], ['dar', 'daryanur']] as const) {
     await $.command.run({ command: 'backdrop', args } as any); expect(scene(s.looks.at(-1))).toBe(want)
   }
+})
+test('a name every object has is not a theme', async ($, on) => {
+  const s = setup(on); s.answer = 'toString'; await start($); const n = s.looks.length
+  await $.command.run({ command: 'backdrop', args: '' } as any)
+  expect(s.looks.length).toBe(n); expect(Object.values(s.store).includes('toString')).toBe(false)
 })
